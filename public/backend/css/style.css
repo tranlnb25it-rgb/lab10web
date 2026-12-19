@@ -1,0 +1,51 @@
+/* ===== Giao dien backend (mo phong template admin W3layouts) ===== */
+body { font-family: 'Roboto', Arial, sans-serif; background: #f1f2f7; color: #555; }
+
+/* Trang dang nhap */
+.log-w3 { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #8b5c7e 0%, #eb6f6f 100%); }
+.w3layouts-main { background: rgba(255,255,255,.12); padding: 40px 35px; width: 380px; max-width: calc(100% - 32px); border-radius: 4px; }
+.w3layouts-main h2 { color: #fff; text-align: center; margin: 0 0 25px; font-size: 28px; }
+.w3layouts-main input.ggg { width: 100%; padding: 12px 14px; margin-bottom: 15px; border: 0; border-radius: 2px; font-size: 15px; }
+.w3layouts-main span, .w3layouts-main h6, .w3layouts-main p { color: #fff; }
+.w3layouts-main h6 { float: right; margin: 3px 0; }
+.w3layouts-main h6 a, .w3layouts-main p a { color: #fff; text-decoration: underline; }
+.w3layouts-main input[type=submit] { width: 100%; padding: 12px; margin: 15px 0; border: 0; background: #fff; color: #8b5c7e; font-weight: 700; font-size: 16px; cursor: pointer; }
+.w3layouts-main .hint { font-size: 13px; opacity: .85; }
+
+/* Thong bao loi dang nhap (Bai tap 3 - Buoc 12) */
+span.text-alert {
+    color: red;
+    font-size: 17px;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    display: block;
+    background: #fff;
+    padding: 6px;
+    margin-bottom: 15px;
+}
+
+/* Layout admin */
+.header { background: #8b5c7e; height: 60px; position: fixed; top: 0; left: 0; right: 0; z-index: 10; color: #fff; }
+.header .brand { float: left; width: 220px; line-height: 60px; text-align: center; font-size: 22px; font-weight: 700; background: #6d4762; }
+.header .brand a { color: #fff; }
+.header .top-nav { float: right; padding: 0 20px; line-height: 60px; }
+.header .top-nav .dropdown-toggle { color: #fff; }
+.header .top-nav .username { margin: 0 6px; }
+#sidebar { position: fixed; top: 60px; bottom: 0; left: 0; width: 220px; background: #2a3542; padding-top: 15px; }
+#sidebar ul { list-style: none; padding: 0; margin: 0; }
+#sidebar ul li a { display: block; color: #aeb2b7; padding: 12px 22px; }
+#sidebar ul li a:hover, #sidebar ul li a.active { background: #35404d; color: #fff; text-decoration: none; }
+#sidebar ul li a i { width: 22px; }
+#main-content { margin-left: 220px; padding-top: 60px; }
+.wrapper { padding: 25px; min-height: calc(100vh - 110px); }
+.footer { background: #fff; padding: 15px; text-align: center; }
+.panel-box { background: #fff; padding: 20px; border-radius: 3px; margin-bottom: 20px; }
+.stat-box { background: #fff; padding: 20px; border-radius: 3px; margin-bottom: 20px; border-left: 4px solid #eb6f6f; }
+.stat-box h3 { margin: 0; font-size: 28px; color: #8b5c7e; }
+
+@media (max-width: 768px) {
+    #sidebar { position: static; width: auto; padding-top: 75px; }
+    #main-content { margin-left: 0; padding-top: 0; }
+    .header .brand { width: auto; padding: 0 15px; }
+}

@@ -1,0 +1,72 @@
+/* ===== Giao dien frontend (mo phong theme E-Shopper) ===== */
+body { font-family: 'Roboto', Arial, sans-serif; color: #696763; background: #fff; }
+a { color: #FE980F; }
+a:hover, a:focus { color: #e08500; text-decoration: none; }
+
+/* Header */
+.header_top { background: #F0F0E9; padding: 8px 0; font-size: 13px; }
+.header_top .contactinfo a { color: #696763; margin-right: 18px; }
+.header_top .social-icons { text-align: right; }
+.header_top .social-icons a { color: #696763; margin-left: 12px; }
+.header-middle { padding: 20px 0; border-bottom: 1px solid #f7f7f0; }
+.header-middle .logo a { font-size: 30px; font-weight: 700; color: #FE980F; letter-spacing: 1px; }
+.header-middle .logo a span { color: #696763; }
+.header-middle .shop-menu { text-align: right; padding-top: 10px; }
+.header-middle .shop-menu a { color: #696763; margin-left: 16px; }
+.header-middle .shop-menu a:hover { color: #FE980F; }
+.header-bottom { padding: 12px 0; }
+.mainmenu ul { list-style: none; padding: 0; margin: 0; }
+.mainmenu ul li { display: inline-block; margin-right: 22px; }
+.mainmenu ul li a { color: #696763; font-size: 16px; font-weight: 500; text-transform: uppercase; }
+.mainmenu ul li a.active, .mainmenu ul li a:hover { color: #FE980F; }
+.search_box input { background: #F0F0E9; border: 0; padding: 6px 12px; width: 100%; }
+
+/* Slider */
+#slider { padding-bottom: 30px; }
+#slider .item { height: 300px; padding: 50px 60px; background: #F0F0E9; }
+#slider .item h1 { font-size: 44px; font-weight: 700; color: #FE980F; margin-top: 30px; }
+#slider .item h1 span { color: #363432; }
+#slider .item h2 { color: #363432; font-size: 26px; }
+#slider .item .big-icon { font-size: 180px; color: #FE980F; opacity: .85; text-align: center; }
+.btn-get { background: #FE980F; color: #fff; border-radius: 0; margin-top: 10px; }
+.btn-get:hover { background: #e08500; color: #fff; }
+
+/* Tieu de muc */
+h2.title { color: #FE980F; font-size: 18px; font-weight: 700; text-transform: uppercase; text-align: center; margin: 0 0 25px; position: relative; }
+h2.title:before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid #ccc; z-index: 0; }
+h2.title span, h2.title { background: transparent; }
+h2.title b { background: #fff; padding: 0 15px; position: relative; z-index: 1; }
+
+/* Sidebar */
+.left-sidebar .panel-group { border: 1px solid #F7F7F0; padding: 10px 15px 15px; }
+.left-sidebar .panel { box-shadow: none; border: 0; border-bottom: 1px solid #F7F7F0; border-radius: 0; margin: 0; }
+.left-sidebar .panel-title a { color: #696763; font-size: 14px; text-transform: uppercase; display: block; padding: 10px 0; }
+.left-sidebar .panel-title a:hover { color: #FE980F; }
+.brands-name ul { list-style: none; padding: 10px 15px; border: 1px solid #F7F7F0; }
+.brands-name ul li a { display: block; color: #696763; padding: 6px 0; }
+.brands-name ul li a span { float: right; }
+.brands-name ul li a:hover { color: #FE980F; }
+
+/* San pham */
+.product-image-wrapper { border: 1px solid #F7F7F0; margin-bottom: 30px; text-align: center; padding: 20px 10px; transition: box-shadow .2s; }
+.product-image-wrapper:hover { box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+.product-image-wrapper .product-icon { font-size: 90px; color: #FE980F; height: 130px; line-height: 130px; }
+.product-image-wrapper h2 { color: #FE980F; font-size: 22px; font-weight: 700; margin: 10px 0 5px; }
+.product-image-wrapper p { color: #696763; min-height: 20px; }
+.add-to-cart { background: #F5F5ED; border: 0; border-radius: 0; color: #696763; }
+.add-to-cart:hover { background: #FE980F; color: #fff; }
+
+/* Tin tuc */
+.news-item { border-bottom: 1px solid #F0F0E9; padding: 15px 0; }
+.news-item h3 { margin: 0 0 6px; font-size: 18px; color: #363432; }
+.news-item small { color: #B3AFA8; }
+
+/* Footer */
+#footer { margin-top: 40px; }
+#footer .footer-top { background: #F0F0E9; padding: 30px 0; }
+#footer .footer-top h2 { color: #FE980F; font-size: 28px; font-weight: 700; margin: 0; }
+#footer .footer-widget { padding: 30px 0; }
+#footer .single-widget h2 { color: #696763; font-size: 16px; font-weight: 500; text-transform: uppercase; }
+#footer .single-widget ul { list-style: none; padding: 0; }
+#footer .single-widget ul li a { color: #8C8C88; line-height: 2; }
+#footer .footer-bottom { background: #D6D6D0; padding: 12px 0; font-size: 13px; }
